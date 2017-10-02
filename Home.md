@@ -1,6 +1,6 @@
 # 兵团战争WIKI
 
-[**文案组入口**](https://github.com/GoneWithArisa/legio/wiki/文案须知)
+## [文案组由此进](https://github.com/GoneWithArisa/legio/wiki/文案须知)
 
 ## 游戏简介
 
