@@ -1,10 +1,18 @@
-Welcome to the legioDoc wiki!
+# 兵团战争WIKI
 
-[enter playground](https://github.com/GoneWithArisa/legioDoc/wiki/playGround)
+[**文案组入口**](https://github.com/GoneWithArisa/legio/wiki/文案须知)
 
-[中文测试](https://github.com/GoneWithArisa/legioDoc/wiki/中文测试)
+## 游戏简介
 
-dsa da s d
-fsafsa
+## 背景介绍
 
-fsafasfas
+## 英雄
+
+|西方小队|[德鲁伊](https://github.com/GoneWithArisa/legio/wiki/德鲁伊)|女法师|剑士|武僧|女游侠|
+|---|---|---|---|---|---|
+|东方小队|墨玉竹|平清岳|何无妄|杜仲|林饮溪|
+
+
+本wiki的地址是<https://github.com/GoneWithArisa/legio/wiki/Home>
+
+***
